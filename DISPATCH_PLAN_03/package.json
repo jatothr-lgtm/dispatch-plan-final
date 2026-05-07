@@ -1,0 +1,8 @@
+{
+  "name": "dispatch-plan-generator",
+  "version": "1.0.0",
+  "description": "Farmley Dispatch Plan Generator",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'"
+  }
+}
